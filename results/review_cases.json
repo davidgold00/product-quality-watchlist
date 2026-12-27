@@ -1,0 +1,142 @@
+[
+  {
+    "case_id": "CASE-01",
+    "period": "2023-01",
+    "facts": {
+      "reviews_last_month": 52,
+      "reviews_last_3_months": 102,
+      "negative_last_month": 12,
+      "negative_last_3_months": 26,
+      "verified_last_3_months": 99,
+      "predicted_next_month_negative": 7.465,
+      "recent_negative_per_month": 8.66667,
+      "theme_irritation": 5,
+      "theme_performance": 5
+    }
+  },
+  {
+    "case_id": "CASE-02",
+    "period": "2023-01",
+    "facts": {
+      "reviews_last_month": 92,
+      "reviews_last_3_months": 108,
+      "negative_last_month": 13,
+      "negative_last_3_months": 16,
+      "verified_last_3_months": 107,
+      "predicted_next_month_negative": 20.58136,
+      "recent_negative_per_month": 5.33333,
+      "theme_performance": 3
+    }
+  },
+  {
+    "case_id": "CASE-03",
+    "period": "2023-01",
+    "facts": {
+      "reviews_last_month": 35,
+      "reviews_last_3_months": 110,
+      "negative_last_month": 8,
+      "negative_last_3_months": 29,
+      "verified_last_3_months": 104,
+      "predicted_next_month_negative": 5.00574,
+      "recent_negative_per_month": 9.66667,
+      "theme_packaging": 5,
+      "theme_damage_leak": 12,
+      "theme_performance": 7
+    }
+  },
+  {
+    "case_id": "CASE-04",
+    "period": "2023-01",
+    "facts": {
+      "reviews_last_month": 31,
+      "reviews_last_3_months": 75,
+      "negative_last_month": 8,
+      "negative_last_3_months": 21,
+      "verified_last_3_months": 74,
+      "predicted_next_month_negative": 7.57647,
+      "recent_negative_per_month": 7.0
+    }
+  },
+  {
+    "case_id": "CASE-05",
+    "period": "2023-01",
+    "facts": {
+      "reviews_last_month": 13,
+      "reviews_last_3_months": 13,
+      "negative_last_month": 10,
+      "negative_last_3_months": 10,
+      "verified_last_3_months": 13,
+      "predicted_next_month_negative": 5.38594,
+      "recent_negative_per_month": 3.33333
+    }
+  },
+  {
+    "case_id": "CASE-06",
+    "period": "2023-01",
+    "facts": {
+      "reviews_last_month": 22,
+      "reviews_last_3_months": 36,
+      "negative_last_month": 5,
+      "negative_last_3_months": 11,
+      "verified_last_3_months": 34,
+      "predicted_next_month_negative": 3.90783,
+      "recent_negative_per_month": 3.66667,
+      "theme_irritation": 3
+    }
+  },
+  {
+    "case_id": "CASE-07",
+    "period": "2023-01",
+    "facts": {
+      "reviews_last_month": 21,
+      "reviews_last_3_months": 29,
+      "negative_last_month": 9,
+      "negative_last_3_months": 10,
+      "verified_last_3_months": 27,
+      "predicted_next_month_negative": 4.25318,
+      "recent_negative_per_month": 3.33333,
+      "theme_performance": 4
+    }
+  },
+  {
+    "case_id": "CASE-08",
+    "period": "2023-01",
+    "facts": {
+      "reviews_last_month": 36,
+      "reviews_last_3_months": 116,
+      "negative_last_month": 2,
+      "negative_last_3_months": 15,
+      "verified_last_3_months": 64,
+      "predicted_next_month_negative": 3.01136,
+      "recent_negative_per_month": 5.0
+    }
+  },
+  {
+    "case_id": "CASE-09",
+    "period": "2023-01",
+    "facts": {
+      "reviews_last_month": 7,
+      "reviews_last_3_months": 20,
+      "negative_last_month": 6,
+      "negative_last_3_months": 14,
+      "verified_last_3_months": 19,
+      "predicted_next_month_negative": 2.74073,
+      "recent_negative_per_month": 4.66667,
+      "theme_packaging": 4,
+      "theme_damage_leak": 11
+    }
+  },
+  {
+    "case_id": "CASE-10",
+    "period": "2023-01",
+    "facts": {
+      "reviews_last_month": 10,
+      "reviews_last_3_months": 24,
+      "negative_last_month": 3,
+      "negative_last_3_months": 11,
+      "verified_last_3_months": 23,
+      "predicted_next_month_negative": 3.12459,
+      "recent_negative_per_month": 3.66667
+    }
+  }
+]
