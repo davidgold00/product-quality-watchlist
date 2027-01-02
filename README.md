@@ -41,6 +41,8 @@ With a local Ollama server and a model already installed:
 python review.py CASE-01 --agent qwen2.5:3b
 ```
 
+Local inference uses a loopback-only HTTP connection, ignores environment proxies and rejects redirects. Responses larger than 1 MiB are rejected and the manual evidence card remains available.
+
 The human review-speed outcome has **not been measured**; the tool is not a claim of AI benefit. A future counterbalanced review trial should compare the same queues and same aggregate facts, with/without optional agent suggestions, against independently adjudicated evidence relevance and investigation decisions. Require at least 20% faster median review at no loss of decision or evidence accuracy. Include failures, ambiguous themes, and time to correct a mistaken suggestion in both arms. No customer contact or product changes occur.
 
 ## Reproduce with the real historical data

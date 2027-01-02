@@ -2,7 +2,8 @@
 import argparse
 import json
 from pathlib import Path
-from urllib.request import Request, urlopen
+from urllib.request import Request
+from local_http import open_local_json
 
 REQUIRED = {"reviews_last_3_months", "negative_last_3_months"}
 ACTIONS = {"inspect_quality", "investigate_listing", "monitor", "insufficient_evidence"}
@@ -44,8 +45,7 @@ def local_model(model, case):
                      {"role": "user", "content": json.dumps(prompt)}]}).encode(),
         headers={"Content-Type": "application/json"})
     try:
-        with urlopen(request, timeout=90) as response:
-            raw = json.loads(response.read())["message"]["content"]
+        raw = open_local_json(request)["message"]["content"]
         return verify(case, json.loads(raw))
     except (OSError, ValueError, KeyError, TypeError):
         return manual(case, "agent_unavailable_or_unverified")

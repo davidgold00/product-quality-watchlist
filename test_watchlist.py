@@ -60,7 +60,7 @@ class Tests(unittest.TestCase):
         self.assertEqual(verify(c, valid)["status"], "needs_human_review")
         with self.assertRaises(ValueError):
             verify(c, {**valid, "citations":valid["citations"]+["invented"]})
-        with patch("review.urlopen", side_effect=URLError("offline")):
+        with patch("review.open_local_json", side_effect=URLError("offline")):
             self.assertEqual(local_model("unavailable", c)["status"], "agent_unavailable_or_unverified")
 
 
